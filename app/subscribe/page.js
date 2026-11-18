@@ -4,7 +4,7 @@ import Link from "next/link";
 import AuthShell from "../AuthShell";
 
 // ضع رقم التحويل الحقيقي هنا
-const TRANSFER_NUMBER = "01xxxxxxxxx";
+const TRANSFER_NUMBER = "01144842231";
 
 export default function SubscribePage() {
   const [status, setStatus] = useState("idle");
@@ -43,7 +43,7 @@ export default function SubscribePage() {
             <div className="text-xs text-muted">الاشتراك الشهري</div>
             <div className="gold-text font-display text-4xl font-bold">99 <span className="text-base">جنيه / شهر</span></div>
           </div>
-          <span className="eyebrow !text-xs">إلغاء في أي وقت</span>
+          {/* {<span className="eyebrow !text-xs">إلغاء في أي وقت</span>} */}
         </div>
         <div className="mt-4 border-t border-veil/10 pt-3 text-sm text-muted">
           حوّل على الرقم: <b dir="ltr" className="text-ink">{TRANSFER_NUMBER}</b>
@@ -54,7 +54,7 @@ export default function SubscribePage() {
         <div>
           <label className="mb-1.5 block text-sm text-muted">طريقة الدفع</label>
           <select name="method" className="input" required defaultValue="vodafone_cash">
-            <option value="vodafone_cash">فودافون كاش</option>
+            {/*<option value="vodafone_cash">فودافون كاش</option>*/}
             <option value="instapay">إنستا باي</option>
           </select>
         </div>

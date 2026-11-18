@@ -75,7 +75,7 @@ export default function Page() {
         <p>
           لأي سؤال بخصوص خصوصية بياناتك، راسلنا على{" "}
           <a href="mailto:forsa@forsa.com" className="text-teal font-bold">
-            ot.forsa7@gmail.com
+            eng.omartorky@gmail.com
           </a>
           .
         </p>

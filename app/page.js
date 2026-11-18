@@ -151,7 +151,7 @@ export default function Home() {
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 py-8 text-center text-sm text-muted sm:flex-row sm:text-right">
           <p>فرصة — منصة غير رسمية، بتجمّع وتعرض إعلانات منشورة على منصات العمل الحر العامة.</p>
           <div className="flex gap-5">
-            <Link href="/terms" className="hover:text-ink">الشروط</Link>
+            {/* {<Link href="/terms" className="hover:text-ink">الشروط</Link>} */}
             <Link href="/privacy" className="hover:text-ink">الخصوصية</Link>
           </div>
         </div>
